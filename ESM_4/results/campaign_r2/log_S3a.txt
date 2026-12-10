@@ -1,0 +1,10 @@
+[S3a] 800 tasks, 800 to do (3200 runs)
+[S3a] 100/800 tasks, 400 runs, 3.5 min elapsed
+[S3a] 200/800 tasks, 800 runs, 6.8 min elapsed
+[S3a] 300/800 tasks, 1200 runs, 10.1 min elapsed
+[S3a] 400/800 tasks, 1600 runs, 13.5 min elapsed
+[S3a] 500/800 tasks, 2000 runs, 15.4 min elapsed
+[S3a] 600/800 tasks, 2400 runs, 17.3 min elapsed
+[S3a] 700/800 tasks, 2800 runs, 20.8 min elapsed
+[S3a] 800/800 tasks, 3200 runs, 24.2 min elapsed
+[S3a] finished in 24.2 min

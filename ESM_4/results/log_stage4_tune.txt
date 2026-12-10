@@ -1,0 +1,27 @@
+[T_b] 1080 tasks, 1080 to do (1080 runs)
+[T_b] 200/1080 tasks, 200 runs, 2.7 min elapsed
+[T_b] 400/1080 tasks, 400 runs, 4.4 min elapsed
+[T_b] 600/1080 tasks, 600 runs, 5.9 min elapsed
+[T_b] 800/1080 tasks, 800 runs, 7.6 min elapsed
+[T_b] 1000/1080 tasks, 1000 runs, 9.5 min elapsed
+[T_b] 1080/1080 tasks, 1080 runs, 10.1 min elapsed
+[T_b] finished in 10.1 min
+B -> {'zeta': 0.5, 'obj': -3.246438767624392, 'gm_bri': 0.03891253796266511, 'peak_rel': 0.002252593638979939, 'max_travel': 0.0568543079639047, 'mean_peak_accel': 13.692756398780842, 'rms_accel': 2.703377401991609, 'feasible': True, 'violation': 0.0, 'n': 108}
+[T_cd] 2160 tasks, 2160 to do (2160 runs)
+[T_cd] 300/2160 tasks, 300 runs, 3.3 min elapsed
+[T_cd] 600/2160 tasks, 600 runs, 6.1 min elapsed
+[T_cd] 900/2160 tasks, 900 runs, 9.5 min elapsed
+[T_cd] 1200/2160 tasks, 1200 runs, 12.5 min elapsed
+[T_cd] 1500/2160 tasks, 1500 runs, 15.9 min elapsed
+[T_cd] 1800/2160 tasks, 1800 runs, 18.9 min elapsed
+[T_cd] 2100/2160 tasks, 2100 runs, 22.2 min elapsed
+[T_cd] 2160/2160 tasks, 2160 runs, 22.6 min elapsed
+[T_cd] finished in 22.6 min
+C/D -> {'zeta': 0.5, 'sky_floor': 0.0, 'obj': -3.545100672276802, 'gm_bri': 0.028865716386014397, 'peak_rel': 0.001794527317449774, 'max_travel': 0.056534184291327, 'mean_peak_accel': 13.94105483569218, 'rms_accel': 2.668193519690832, 'feasible': True, 'violation': 0.0, 'n': 108}
+[T_e2] 324 tasks, 324 to do (324 runs)
+[T_e2] 100/324 tasks, 100 runs, 1.4 min elapsed
+[T_e2] 200/324 tasks, 200 runs, 2.7 min elapsed
+[T_e2] 300/324 tasks, 300 runs, 4.0 min elapsed
+[T_e2] 324/324 tasks, 324 runs, 4.3 min elapsed
+[T_e2] finished in 4.3 min
+STAGE4_TUNE_DONE

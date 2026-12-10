@@ -1,0 +1,110 @@
+[T_ref] 324 tasks, 0 to do (0 runs)
+[T_ref] finished in 0.0 min
+[T_b] 1080 tasks, 0 to do (0 runs)
+[T_b] finished in 0.0 min
+B -> {'zeta': 1.0, 'obj': -2.111907932637552, 'gm_bri': 0.12100687308568547, 'peak_rel': 0.0023999595939317997, 'max_travel': 0.0372098871857568, 'mean_peak_accel': 15.291826056356422, 'rms_accel': 2.6656788785820176, 'feasible': True, 'violation': 0.0, 'n': 108}
+[T_cd] 2160 tasks, 0 to do (0 runs)
+[T_cd] finished in 0.0 min
+C/D -> {'zeta': 1.1, 'sky_floor': 0.5, 'obj': -2.8864986898665204, 'gm_bri': 0.05577114322500567, 'peak_rel': 0.002061801593119224, 'max_travel': 0.0383475261029651, 'mean_peak_accel': 14.86119271334587, 'rms_accel': 2.571886378627236, 'feasible': True, 'violation': 0.0, 'n': 108}
+[T_dref] 324 tasks, 0 to do (0 runs)
+[T_dref] finished in 0.0 min
+[T_e1] 6480 tasks, 0 to do (0 runs)
+[T_e1] finished in 0.0 min
+[T_e2] 972 tasks, 698 to do (698 runs)
+[T_e2] 200/698 tasks, 200 runs, 2.7 min elapsed
+[T_e2] 400/698 tasks, 400 runs, 5.5 min elapsed
+[T_e2] 600/698 tasks, 600 runs, 8.2 min elapsed
+[T_e2] 698/698 tasks, 698 runs, 9.5 min elapsed
+[T_e2] finished in 9.5 min
+{
+ "FR/full/liner": [
+  0.9,
+  0.75,
+  0.0
+ ],
+ "FR/full/loose": [
+  1.1,
+  0.5,
+  0.0
+ ],
+ "FR/full/none": [
+  1.1,
+  0.5,
+  0.0
+ ],
+ "FR/partial/liner": [
+  1.1,
+  0.5,
+  0.0
+ ],
+ "FR/partial/loose": [
+  1.1,
+  0.5,
+  0.0
+ ],
+ "FR/partial/none": [
+  1.1,
+  0.5,
+  0.0
+ ],
+ "MG/full/liner": [
+  1.1,
+  0.5,
+  0.0
+ ],
+ "MG/full/loose": [
+  1.1,
+  0.5,
+  0.0
+ ],
+ "MG/full/none": [
+  1.1,
+  0.5,
+  4.0
+ ],
+ "MG/partial/liner": [
+  1.1,
+  0.5,
+  4.0
+ ],
+ "MG/partial/loose": [
+  1.1,
+  0.5,
+  0.0
+ ],
+ "MG/partial/none": [
+  1.1,
+  0.5,
+  0.0
+ ],
+ "PR/full/liner": [
+  1.1,
+  0.5,
+  0.0
+ ],
+ "PR/full/loose": [
+  1.1,
+  0.5,
+  4.0
+ ],
+ "PR/full/none": [
+  1.1,
+  0.5,
+  0.0
+ ],
+ "PR/partial/liner": [
+  1.1,
+  0.5,
+  2.0
+ ],
+ "PR/partial/loose": [
+  1.1,
+  0.5,
+  0.0
+ ],
+ "PR/partial/none": [
+  1.1,
+  0.5,
+  0.0
+ ]
+}

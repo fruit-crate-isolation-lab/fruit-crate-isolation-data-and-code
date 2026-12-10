@@ -1,0 +1,3 @@
+[T_ref] 324 tasks, 324 to do (324 runs)
+[T_ref] 100/324 tasks, 100 runs, 0.9 min elapsed
+[T_ref] 200/324 tasks, 200 runs, 1.7 min elapsed

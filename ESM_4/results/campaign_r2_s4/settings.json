@@ -1,0 +1,72 @@
+{
+  "round": 2,
+  "fs": 2.5,
+  "zeta_B": 0.5,
+  "zeta_CD": 0.5,
+  "sky_floor": 0.0,
+  "support": "unilateral",
+  "guard_action": "soft",
+  "guard_trigger": "predict",
+  "guard_horizon": 0.02,
+  "guard_travel_frac": 0.6,
+  "note": "preliminary values before stages K, S1 and T of Round 2 (rule RV6)",
+  "accel_range_g": 8.0,
+  "fault_ignore_saturation": true,
+  "kimp": 1600000.0,
+  "kimp_met": true,
+  "fs_rule": "lower geometric-mean BRI (Cases B-E)",
+  "fs_rel_diff": 8.454495358857752,
+  "smax": 0.06,
+  "travel_range": 0.06,
+  "stage": "S4 travel-budget sensitivity (exploratory)",
+  "e_step1": {
+    "FR/full/loose": [
+      0.5,
+      0.75
+    ],
+    "FR/partial/loose": [
+      0.7,
+      0.25
+    ],
+    "MG/full/loose": [
+      0.5,
+      0.5
+    ],
+    "MG/partial/loose": [
+      0.5,
+      0.0
+    ],
+    "PR/full/loose": [
+      0.5,
+      0.5
+    ],
+    "PR/partial/loose": [
+      0.5,
+      0.0
+    ]
+  },
+  "schedule": {
+    "FR/full/loose": 0.5,
+    "FR/partial/loose": 0.7,
+    "MG/full/loose": 0.5,
+    "MG/partial/loose": 0.5,
+    "PR/full/loose": 0.5,
+    "PR/partial/loose": 0.5
+  },
+  "floor_classes": {
+    "FR/full/loose": 0.75,
+    "FR/partial/loose": 0.25,
+    "MG/full/loose": 0.5,
+    "MG/partial/loose": 0.0,
+    "PR/full/loose": 0.5,
+    "PR/partial/loose": 0.0
+  },
+  "guard_classes": {
+    "FR/full/loose": 2.0,
+    "FR/partial/loose": 4.0,
+    "MG/full/loose": 1.0,
+    "MG/partial/loose": 1.0,
+    "PR/full/loose": 2.0,
+    "PR/partial/loose": 1.0
+  }
+}

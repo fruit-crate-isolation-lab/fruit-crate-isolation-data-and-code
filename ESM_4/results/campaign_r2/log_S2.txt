@@ -1,0 +1,29 @@
+[S2] 1140 tasks, 1140 to do (5700 runs)
+[S2] 60/1140 tasks, 300 runs, 4.9 min elapsed
+[S2] 120/1140 tasks, 600 runs, 9.2 min elapsed
+[S2] 180/1140 tasks, 900 runs, 11.6 min elapsed
+[S2] 240/1140 tasks, 1200 runs, 13.4 min elapsed
+[S2] 300/1140 tasks, 1500 runs, 14.9 min elapsed
+[S2] 360/1140 tasks, 1800 runs, 16.2 min elapsed
+[S2] 420/1140 tasks, 2100 runs, 19.7 min elapsed
+[S2] 480/1140 tasks, 2400 runs, 24.2 min elapsed
+[S2] 540/1140 tasks, 2700 runs, 26.7 min elapsed
+[S2] 600/1140 tasks, 3000 runs, 28.7 min elapsed
+[S2] 660/1140 tasks, 3300 runs, 30.4 min elapsed
+[S2] 720/1140 tasks, 3600 runs, 31.7 min elapsed
+[S2] 780/1140 tasks, 3900 runs, 34.1 min elapsed
+[S2] 840/1140 tasks, 4200 runs, 38.9 min elapsed
+[S2] 900/1140 tasks, 4500 runs, 41.8 min elapsed
+[S2] 960/1140 tasks, 4800 runs, 44.2 min elapsed
+[S2] 1020/1140 tasks, 5100 runs, 45.8 min elapsed
+[S2] 1080/1140 tasks, 5400 runs, 47.3 min elapsed
+[S2] 1140/1140 tasks, 5700 runs, 48.6 min elapsed
+[S2] finished in 48.6 min
+[S2G] 360 tasks, 360 to do (360 runs)
+[S2G] 60/360 tasks, 60 runs, 0.7 min elapsed
+[S2G] 120/360 tasks, 120 runs, 1.5 min elapsed
+[S2G] 180/360 tasks, 180 runs, 2.2 min elapsed
+[S2G] 240/360 tasks, 240 runs, 2.9 min elapsed
+[S2G] 300/360 tasks, 300 runs, 3.7 min elapsed
+[S2G] 360/360 tasks, 360 runs, 4.4 min elapsed
+[S2G] finished in 4.4 min

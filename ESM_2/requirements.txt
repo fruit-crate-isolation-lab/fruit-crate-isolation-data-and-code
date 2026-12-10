@@ -1,0 +1,15 @@
+# Python environment of the simulation code (Online Resource 2)
+# Pinned stable releases, verified together on the analysis workflow (October 2026).
+# Python 3.12. Install with:  python -m pip install -r requirements.txt
+numpy==2.5.3
+scipy==1.18.1
+numba==0.68.0          # compiled fixed-step solver of the co-simulation loop
+llvmlite==0.50.0       # compiler back end required by numba
+pandas==3.0.6
+matplotlib==3.11.2
+control==0.10.2        # python-control: transmissibility / frequency-response checks
+SALib==1.6.0           # Sobol sensitivity analysis
+statsmodels==0.15.0    # mixed-effects models and Holm correction
+pyarrow==25.0.1        # Parquet storage of run results
+# Optional, only for re-rendering Fig. 1 (scripts/journal/make_fig1.py):
+# playwright==1.56.0

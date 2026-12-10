@@ -1,0 +1,47 @@
+{
+  "control_period_ms": 2.0,
+  "samples_per_period": 2,
+  "cpu_hz": 240000000.0,
+  "per_sample_ops": {
+    "sensor scaling (4 channels)": 8,
+    "velocity estimators (2 leaky integrators, 1 filtered derivative)": 12,
+    "supervisor: shock trigger, range and stuck checks": 15,
+    "fruit observer, 4 substeps of the unilateral sub-model": 52
+  },
+  "per_tick_ops": {
+    "RLS payload update (Eq. 16-17)": 15,
+    "on-state damping 2 zeta sqrt(ks m)": 3,
+    "skyhook law with off-state floor": 4,
+    "guard: closure prediction over Th (worst case, no early exit)": 640,
+    "supervisor: shock rule, rate limit, saturation": 12,
+    "internal actuator model": 3
+  },
+  "special_per_tick": {
+    "division (RLS gain)": 1,
+    "square root (on-state damping)": 1,
+    "power (current map for the PWM duty)": 1
+  },
+  "ops_per_period": 851,
+  "special_per_period": 3,
+  "io_per_sample_us": {
+    "two SPI accelerometer reads (2 x 20 us)": 40.0,
+    "three ADC1 conversions (3 x 40 us)": 120.0
+  },
+  "io_us_per_period": 320.0,
+  "cases": {
+    "single precision": {
+      "cycles": 8810,
+      "compute_us": 36.708333333333336,
+      "total_us": 356.7083333333333,
+      "utilization_pct": 17.835416666666664,
+      "fits": true
+    },
+    "double precision (emulated)": {
+      "cycles": 88100,
+      "compute_us": 367.08333333333337,
+      "total_us": 687.0833333333334,
+      "utilization_pct": 34.35416666666667,
+      "fits": true
+    }
+  }
+}

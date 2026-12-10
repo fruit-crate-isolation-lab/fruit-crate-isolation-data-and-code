@@ -1,0 +1,11 @@
+[S1] 48 tasks, 48 to do (240 runs)
+[S1] 12/48 tasks, 60 runs, 0.9 min elapsed
+[S1] 24/48 tasks, 120 runs, 1.1 min elapsed
+[S1] 36/48 tasks, 180 runs, 1.9 min elapsed
+[S1] 48/48 tasks, 240 runs, 2.1 min elapsed
+[S1] finished in 2.1 min
+       gm_bri  mean_peak_travel   n
+fs                                 
+2.5  0.944704          0.038653  96
+4.0  0.901933          0.027096  96
+fs = 4.0 | BRI within 5 %; lower mean peak stage travel (relative difference 4.7 %)

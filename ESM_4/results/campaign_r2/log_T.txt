@@ -1,0 +1,61 @@
+[T_ref] 324 tasks, 324 to do (324 runs)
+[T_ref] 100/324 tasks, 100 runs, 0.9 min elapsed
+[T_ref] 200/324 tasks, 200 runs, 1.7 min elapsed
+[T_ref] 300/324 tasks, 300 runs, 2.5 min elapsed
+[T_ref] 324/324 tasks, 324 runs, 2.7 min elapsed
+[T_ref] finished in 2.7 min
+[T_b] 1080 tasks, 1080 to do (1080 runs)
+[T_b] 200/1080 tasks, 200 runs, 1.8 min elapsed
+[T_b] 400/1080 tasks, 400 runs, 3.4 min elapsed
+[T_b] 600/1080 tasks, 600 runs, 4.9 min elapsed
+[T_b] 800/1080 tasks, 800 runs, 6.7 min elapsed
+[T_b] 1000/1080 tasks, 1000 runs, 8.3 min elapsed
+[T_b] 1080/1080 tasks, 1080 runs, 8.9 min elapsed
+[T_b] finished in 8.9 min
+B -> {'zeta': 1.0, 'obj': -2.111907932637552, 'gm_bri': 0.12100687308568547, 'peak_rel': 0.0023999595939317997, 'max_travel': 0.0372098871857568, 'mean_peak_accel': 15.291826056356422, 'rms_accel': 2.6656788785820176, 'feasible': True, 'violation': 0.0, 'n': 108}
+[T_cd] 2160 tasks, 2160 to do (2160 runs)
+[T_cd] 200/2160 tasks, 200 runs, 2.5 min elapsed
+[T_cd] 400/2160 tasks, 400 runs, 4.9 min elapsed
+[T_cd] 600/2160 tasks, 600 runs, 6.6 min elapsed
+[T_cd] 800/2160 tasks, 800 runs, 9.0 min elapsed
+[T_cd] 1000/2160 tasks, 1000 runs, 11.1 min elapsed
+[T_cd] 1200/2160 tasks, 1200 runs, 13.0 min elapsed
+[T_cd] 1400/2160 tasks, 1400 runs, 15.3 min elapsed
+[T_cd] 1600/2160 tasks, 1600 runs, 17.5 min elapsed
+[T_cd] 1800/2160 tasks, 1800 runs, 19.3 min elapsed
+[T_cd] 2000/2160 tasks, 2000 runs, 21.6 min elapsed
+[T_cd] 2160/2160 tasks, 2160 runs, 23.0 min elapsed
+[T_cd] finished in 23.0 min
+C/D -> {'zeta': 1.1, 'sky_floor': 0.5, 'obj': -2.8864986898665204, 'gm_bri': 0.05577114322500567, 'peak_rel': 0.002061801593119224, 'max_travel': 0.0383475261029651, 'mean_peak_accel': 14.86119271334587, 'rms_accel': 2.571886378627236, 'feasible': True, 'violation': 0.0, 'n': 108}
+[T_dref] 324 tasks, 324 to do (324 runs)
+[T_dref] 100/324 tasks, 100 runs, 1.1 min elapsed
+[T_dref] 200/324 tasks, 200 runs, 2.1 min elapsed
+[T_dref] 300/324 tasks, 300 runs, 3.1 min elapsed
+[T_dref] 324/324 tasks, 324 runs, 3.4 min elapsed
+[T_dref] finished in 3.4 min
+[T_e1] 6480 tasks, 6480 to do (6480 runs)
+[T_e1] 300/6480 tasks, 300 runs, 3.9 min elapsed
+[T_e1] 600/6480 tasks, 600 runs, 7.0 min elapsed
+[T_e1] 900/6480 tasks, 900 runs, 10.8 min elapsed
+[T_e1] 1200/6480 tasks, 1200 runs, 13.9 min elapsed
+[T_e1] 1500/6480 tasks, 1500 runs, 17.7 min elapsed
+[T_e1] 1800/6480 tasks, 1800 runs, 20.8 min elapsed
+[T_e1] 2100/6480 tasks, 2100 runs, 24.5 min elapsed
+[T_e1] 2400/6480 tasks, 2400 runs, 27.6 min elapsed
+[T_e1] 2700/6480 tasks, 2700 runs, 31.4 min elapsed
+[T_e1] 3000/6480 tasks, 3000 runs, 34.5 min elapsed
+[T_e1] 3300/6480 tasks, 3300 runs, 38.3 min elapsed
+[T_e1] 3600/6480 tasks, 3600 runs, 41.4 min elapsed
+[T_e1] 3900/6480 tasks, 3900 runs, 45.3 min elapsed
+[T_e1] 4200/6480 tasks, 4200 runs, 48.4 min elapsed
+[T_e1] 4500/6480 tasks, 4500 runs, 52.1 min elapsed
+[T_e1] 4800/6480 tasks, 4800 runs, 55.2 min elapsed
+[T_e1] 5100/6480 tasks, 5100 runs, 58.9 min elapsed
+[T_e1] 5400/6480 tasks, 5400 runs, 62.1 min elapsed
+[T_e1] 5700/6480 tasks, 5700 runs, 65.9 min elapsed
+[T_e1] 6000/6480 tasks, 6000 runs, 69.0 min elapsed
+[T_e1] 6300/6480 tasks, 6300 runs, 72.7 min elapsed
+[T_e1] 6480/6480 tasks, 6480 runs, 74.4 min elapsed
+[T_e1] finished in 74.4 min
+[T_e2] 972 tasks, 972 to do (972 runs)
+[T_e2] 200/972 tasks, 200 runs, 2.7 min elapsed

@@ -1,0 +1,9 @@
+[S4E] 432 tasks, 432 to do (2160 runs)
+[S4E] 100/432 tasks, 500 runs, 5.2 min elapsed
+[S4E] 200/432 tasks, 1000 runs, 10.0 min elapsed
+[S4E] 300/432 tasks, 1500 runs, 13.4 min elapsed
+[S4E] 400/432 tasks, 2000 runs, 17.9 min elapsed
+[S4E] 432/432 tasks, 2160 runs, 18.6 min elapsed
+[S4E] finished in 18.6 min
+STAGE4_DONE
+wrote results/campaign_r2_s4/analysis_s4.json

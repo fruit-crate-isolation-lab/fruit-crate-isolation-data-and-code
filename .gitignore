@@ -1,0 +1,9 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Generated when the README steps are run (copies of ESM_3 and ESM_4, and rebuilt figures)
+ESM_2/simulation/results/
+ESM_2/simulation/figure_data/
+ESM_2/simulation/journal_figures/

@@ -1,0 +1,153 @@
+{
+  "round": 2,
+  "fs": 2.5,
+  "zeta_B": 1.0,
+  "zeta_CD": 1.1,
+  "sky_floor": 0.5,
+  "support": "unilateral",
+  "guard_action": "soft",
+  "guard_trigger": "predict",
+  "guard_horizon": 0.02,
+  "guard_travel_frac": 0.6,
+  "schedule": {
+    "FR/full/liner": 0.9,
+    "FR/full/loose": 1.1,
+    "FR/full/none": 1.1,
+    "FR/partial/liner": 1.1,
+    "FR/partial/loose": 1.1,
+    "FR/partial/none": 1.1,
+    "MG/full/liner": 1.1,
+    "MG/full/loose": 1.1,
+    "MG/full/none": 1.1,
+    "MG/partial/liner": 1.1,
+    "MG/partial/loose": 1.1,
+    "MG/partial/none": 1.1,
+    "PR/full/liner": 1.1,
+    "PR/full/loose": 1.1,
+    "PR/full/none": 1.1,
+    "PR/partial/liner": 1.1,
+    "PR/partial/loose": 1.1,
+    "PR/partial/none": 1.1
+  },
+  "guard_classes": {
+    "FR/full/liner": 0.0,
+    "FR/full/loose": 0.0,
+    "FR/full/none": 0.0,
+    "FR/partial/liner": 0.0,
+    "FR/partial/loose": 0.0,
+    "FR/partial/none": 0.0,
+    "MG/full/liner": 0.0,
+    "MG/full/loose": 0.0,
+    "MG/full/none": 4.0,
+    "MG/partial/liner": 4.0,
+    "MG/partial/loose": 0.0,
+    "MG/partial/none": 0.0,
+    "PR/full/liner": 0.0,
+    "PR/full/loose": 4.0,
+    "PR/full/none": 0.0,
+    "PR/partial/liner": 2.0,
+    "PR/partial/loose": 0.0,
+    "PR/partial/none": 0.0
+  },
+  "note": "preliminary values before stages K, S1 and T of Round 2 (rule RV6)",
+  "accel_range_g": 8.0,
+  "fault_ignore_saturation": true,
+  "kimp": 1600000.0,
+  "kimp_met": true,
+  "fs_rule": "lower geometric-mean BRI (Cases B-E)",
+  "fs_rel_diff": 8.454495358857752,
+  "e_step1": {
+    "FR/full/liner": [
+      0.9,
+      0.75
+    ],
+    "FR/full/loose": [
+      1.1,
+      0.5
+    ],
+    "FR/full/none": [
+      1.1,
+      0.5
+    ],
+    "FR/partial/liner": [
+      1.1,
+      0.5
+    ],
+    "FR/partial/loose": [
+      1.1,
+      0.5
+    ],
+    "FR/partial/none": [
+      1.1,
+      0.5
+    ],
+    "MG/full/liner": [
+      1.1,
+      0.5
+    ],
+    "MG/full/loose": [
+      1.1,
+      0.5
+    ],
+    "MG/full/none": [
+      1.1,
+      0.5
+    ],
+    "MG/partial/liner": [
+      1.1,
+      0.5
+    ],
+    "MG/partial/loose": [
+      1.1,
+      0.5
+    ],
+    "MG/partial/none": [
+      1.1,
+      0.5
+    ],
+    "PR/full/liner": [
+      1.1,
+      0.5
+    ],
+    "PR/full/loose": [
+      1.1,
+      0.5
+    ],
+    "PR/full/none": [
+      1.1,
+      0.5
+    ],
+    "PR/partial/liner": [
+      1.1,
+      0.5
+    ],
+    "PR/partial/loose": [
+      1.1,
+      0.5
+    ],
+    "PR/partial/none": [
+      1.1,
+      0.5
+    ]
+  },
+  "floor_classes": {
+    "FR/full/liner": 0.75,
+    "FR/full/loose": 0.5,
+    "FR/full/none": 0.5,
+    "FR/partial/liner": 0.5,
+    "FR/partial/loose": 0.5,
+    "FR/partial/none": 0.5,
+    "MG/full/liner": 0.5,
+    "MG/full/loose": 0.5,
+    "MG/full/none": 0.5,
+    "MG/partial/liner": 0.5,
+    "MG/partial/loose": 0.5,
+    "MG/partial/none": 0.5,
+    "PR/full/liner": 0.5,
+    "PR/full/loose": 0.5,
+    "PR/full/none": 0.5,
+    "PR/partial/liner": 0.5,
+    "PR/partial/loose": 0.5,
+    "PR/partial/none": 0.5
+  }
+}

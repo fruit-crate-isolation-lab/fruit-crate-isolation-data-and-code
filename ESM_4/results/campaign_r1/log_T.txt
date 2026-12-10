@@ -1,0 +1,54 @@
+[T_ref] 162 tasks, 162 to do (162 runs)
+[T_ref] 50/162 tasks, 50 runs, 0.3 min elapsed
+[T_ref] 100/162 tasks, 100 runs, 0.6 min elapsed
+[T_ref] 150/162 tasks, 150 runs, 0.9 min elapsed
+[T_ref] 162/162 tasks, 162 runs, 0.9 min elapsed
+[T_ref] finished in 0.9 min
+[T_bd] 1188 tasks, 1188 to do (1188 runs)
+[T_bd] 200/1188 tasks, 200 runs, 1.4 min elapsed
+[T_bd] 400/1188 tasks, 400 runs, 2.7 min elapsed
+[T_bd] 600/1188 tasks, 600 runs, 4.1 min elapsed
+[T_bd] 800/1188 tasks, 800 runs, 5.4 min elapsed
+[T_bd] 1000/1188 tasks, 1000 runs, 6.7 min elapsed
+[T_bd] 1188/1188 tasks, 1188 runs, 8.0 min elapsed
+[T_bd] finished in 8.0 min
+B -> {'zeta': 0.3, 'obj': -0.493552942312893, 'peak_rel': 0.0006833674045890483, 'max_travel': 0.0320298940616868, 'feasible': True, 'violation': 0.0, 'gm_bri': 0.6104536300849143, 'rms_accel': 3.202112303080161}
+D -> {'zeta': 0.3, 'obj': -0.493552942312893, 'peak_rel': 0.0007459426763043002, 'max_travel': 0.0302654403382091, 'feasible': True, 'violation': 0.0, 'gm_bri': 0.6104536300849143, 'rms_accel': 3.2865502109454274}
+[T_dref] 162 tasks, 162 to do (162 runs)
+[T_dref] 50/162 tasks, 50 runs, 0.4 min elapsed
+[T_dref] 100/162 tasks, 100 runs, 0.8 min elapsed
+[T_dref] 150/162 tasks, 150 runs, 1.1 min elapsed
+[T_dref] 162/162 tasks, 162 runs, 1.2 min elapsed
+[T_dref] finished in 1.2 min
+[T_e] 1944 tasks, 1944 to do (1944 runs)
+[T_e] 200/1944 tasks, 200 runs, 1.9 min elapsed
+[T_e] 400/1944 tasks, 400 runs, 3.7 min elapsed
+[T_e] 600/1944 tasks, 600 runs, 5.6 min elapsed
+[T_e] 800/1944 tasks, 800 runs, 7.5 min elapsed
+[T_e] 1000/1944 tasks, 1000 runs, 9.3 min elapsed
+[T_e] 1200/1944 tasks, 1200 runs, 11.2 min elapsed
+[T_e] 1400/1944 tasks, 1400 runs, 13.1 min elapsed
+[T_e] 1600/1944 tasks, 1600 runs, 15.0 min elapsed
+[T_e] 1800/1944 tasks, 1800 runs, 16.8 min elapsed
+[T_e] 1944/1944 tasks, 1944 runs, 18.3 min elapsed
+[T_e] finished in 18.3 min
+{
+ "FR/full/liner": 0.4,
+ "FR/full/loose": 0.2,
+ "FR/full/none": 0.3,
+ "FR/partial/liner": 0.2,
+ "FR/partial/loose": 0.2,
+ "FR/partial/none": 0.3,
+ "MG/full/liner": 0.3,
+ "MG/full/loose": 0.3,
+ "MG/full/none": 0.3,
+ "MG/partial/liner": 0.3,
+ "MG/partial/loose": 0.3,
+ "MG/partial/none": 0.3,
+ "PR/full/liner": 0.1,
+ "PR/full/loose": 0.3,
+ "PR/full/none": 0.3,
+ "PR/partial/liner": 0.2,
+ "PR/partial/loose": 0.3,
+ "PR/partial/none": 0.3
+}

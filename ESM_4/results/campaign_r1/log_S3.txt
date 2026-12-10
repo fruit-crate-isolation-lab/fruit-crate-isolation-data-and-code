@@ -1,0 +1,38 @@
+[S3a] 800 tasks, 800 to do (3200 runs)
+[S3a] 100/800 tasks, 400 runs, 3.0 min elapsed
+[S3a] 200/800 tasks, 800 runs, 6.1 min elapsed
+[S3a] 300/800 tasks, 1200 runs, 9.0 min elapsed
+[S3a] 400/800 tasks, 1600 runs, 12.0 min elapsed
+[S3a] 500/800 tasks, 2000 runs, 13.6 min elapsed
+[S3a] 600/800 tasks, 2400 runs, 15.3 min elapsed
+[S3a] 700/800 tasks, 2800 runs, 18.3 min elapsed
+[S3a] 800/800 tasks, 3200 runs, 21.4 min elapsed
+[S3a] finished in 21.4 min
+[S3b] 60 tasks, 60 to do (300 runs)
+[S3b] 50/60 tasks, 250 runs, 1.8 min elapsed
+[S3b] 60/60 tasks, 300 runs, 2.2 min elapsed
+[S3b] finished in 2.2 min
+[S3c] 1800 tasks, 1800 to do (1800 runs)
+[S3c] 200/1800 tasks, 200 runs, 1.5 min elapsed
+[S3c] 400/1800 tasks, 400 runs, 3.0 min elapsed
+[S3c] 600/1800 tasks, 600 runs, 4.5 min elapsed
+[S3c] 800/1800 tasks, 800 runs, 6.0 min elapsed
+[S3c] 1000/1800 tasks, 1000 runs, 7.4 min elapsed
+[S3c] 1200/1800 tasks, 1200 runs, 8.9 min elapsed
+[S3c] 1400/1800 tasks, 1400 runs, 10.4 min elapsed
+[S3c] 1600/1800 tasks, 1600 runs, 11.9 min elapsed
+[S3c] 1800/1800 tasks, 1800 runs, 13.5 min elapsed
+[S3c] finished in 13.5 min
+[S3d] 162 tasks, 162 to do (810 runs)
+[S3d] 40/162 tasks, 200 runs, 1.7 min elapsed
+[S3d] 80/162 tasks, 400 runs, 2.8 min elapsed
+[S3d] 120/162 tasks, 600 runs, 4.9 min elapsed
+[S3d] 160/162 tasks, 800 runs, 6.6 min elapsed
+[S3d] 162/162 tasks, 810 runs, 6.6 min elapsed
+[S3d] finished in 6.6 min
+[S3dS] 200 tasks, 200 to do (200 runs)
+[S3dS] 50/200 tasks, 50 runs, 0.3 min elapsed
+[S3dS] 100/200 tasks, 100 runs, 0.6 min elapsed
+[S3dS] 150/200 tasks, 150 runs, 1.1 min elapsed
+[S3dS] 200/200 tasks, 200 runs, 1.6 min elapsed
+[S3dS] finished in 1.6 min
