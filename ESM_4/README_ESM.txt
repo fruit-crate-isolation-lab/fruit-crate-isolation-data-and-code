@@ -7,7 +7,7 @@ All data are simulation outputs; the study made no physical measurements.
 
 CONTENTS
   results/campaign_r1/      first campaign (Round 1, first design, 15,998 runs), rules DR1-DR13
-  results/campaign_r2/      second campaign (Round 2, revised design, 40 mm stroke, 24,494 runs), rules RV1-RV11
+  results/campaign_r2/      second campaign (Round 2, second design, 40 mm stroke, 24,494 runs), rules RV1-RV11
   results/campaign_r2_s4/   exploratory Stage 4 with a 60 mm stroke (5,724 runs)
   results/*.log, *.txt      test and verification logs of Round 2 and the Stage 4 logs
 Each campaign folder has the same structure as results/campaign_r3 in Online Resource 3 (RULES file with the time it
