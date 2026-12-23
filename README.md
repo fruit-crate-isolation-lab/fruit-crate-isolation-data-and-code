@@ -1,6 +1,6 @@
 # Fruit-crate semi-active isolation: data and code
 
-Supplementary material (Online Resources 1–5) of the journal article "Predicting Fruit Contact to Control Semi-Active Vibration Isolation in Mango Crates", prepared for the *Journal of Vibration Engineering & Technologies*.
+Supplementary material (Online Resources 1–5) of the article "Predicting Fruit Contact to Control Semi-Active Vibration Isolation in Mango Crates".
 
 Prepared by C.J.T.R.
 

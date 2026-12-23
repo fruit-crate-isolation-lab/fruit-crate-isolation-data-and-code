@@ -1,6 +1,5 @@
 Online Resource 3 (ESM_3.zip) - data of the confirmation campaign (Round 3, final design) and figure source data
 Article: Predicting Fruit Contact to Control Semi-Active Vibration Isolation in Mango Crates
-Journal: Journal of Vibration Engineering & Technologies
 Prepared by: C.J.T.R.
 
 All data are simulation outputs; the study made no physical measurements.

@@ -1,6 +1,5 @@
 Online Resource 2 (ESM_2.zip) - simulation code
 Article: Predicting Fruit Contact to Control Semi-Active Vibration Isolation in Mango Crates
-Journal: Journal of Vibration Engineering & Technologies
 Prepared by: C.J.T.R.
 
 CONTENTS

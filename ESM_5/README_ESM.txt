@@ -1,6 +1,5 @@
 Online Resource 5 (ESM_5.zip) - unilateral tire experiment, half-step runs, paired analyses and figures
 Article: Predicting Fruit Contact to Control Semi-Active Vibration Isolation in Mango Crates
-Journal: Journal of Vibration Engineering & Technologies
 
 All data are simulation outputs; the study made no physical measurements.
 

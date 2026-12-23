@@ -363,7 +363,7 @@ def fig_forest():
              ('Banana parameter sets', d3['banana']['gm_ratio'], d3['banana']['ratio_ci'], 'p'),
              ('Nominal 50 % payload only (Stage 3e)', A3['stage3e']['E_vs_D']['gm_ratio'], A3['stage3e']['E_vs_D']['ratio_ci'], 'p')]
     fig = plt.figure(figsize=(W2, 92 * MM))
-    ax = fig.add_axes([0.272, 0.115, 0.405, 0.875])
+    ax = fig.add_axes([0.297, 0.115, 0.405, 0.875])
     y = np.arange(len(rows))[::-1].astype(float)
     y[1:7] -= 0.4; y[7:] -= 0.8
     out = []
