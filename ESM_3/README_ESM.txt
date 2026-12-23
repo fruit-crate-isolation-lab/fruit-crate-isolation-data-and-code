@@ -1,5 +1,5 @@
 Online Resource 3 (ESM_3.zip) - data of the confirmation campaign (Round 3, final design) and figure source data
-Article: Fragility-Scheduled Semi-Active Vibration Isolation with a Predictive Relative-Motion Guard for Fruit-Crate Transport on Rough Roads
+Article: Predicting Fruit Contact to Control Semi-Active Vibration Isolation in Mango Crates
 Journal: Journal of Vibration Engineering & Technologies
 Prepared by: C.J.T.R.
 
@@ -19,8 +19,10 @@ CONTENTS
       analysis.json            all statistics reported in the article (paired ratios, bootstrap intervals, tests)
       table_*.csv, stage_times.json, log_round3.txt   summary tables, computation times and the run log
   results/*.csv, *.log, timing_budget.json   demonstration run, test log of the final design, loop-timing budget
-  figure_data/              source data of Figs. 4-10 of the article (FigN_data.csv) and the time histories of the
-                            representative run of Fig. 5 (mech_<case>.csv, mech_events_<case>.csv)
+  figure_data/              source data of the figures, named after an earlier layout: Fig5 -> Fig. 10 of the article
+                            (with the time histories mech_<case>.csv and mech_events_<case>.csv), Fig6 -> Fig. 11,
+                            Fig7 -> Fig. 12, Fig8 -> Fig. 14, Fig9 -> Fig. 15, Fig10 -> Fig. 16; Fig4 (results by road
+                            class with confidence intervals) corresponds to Fig. 5
 
 Column definitions of the per-run records are given in Online Resource 1, Tables S31 and S32. To recompute the
 statistics and figures, unzip this archive into the 'simulation' folder of Online Resource 2 and run

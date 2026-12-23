@@ -1,5 +1,5 @@
 Online Resource 4 (ESM_4.zip) - data of the design iterations (Rounds 1 and 2 and the exploratory Stage 4)
-Article: Fragility-Scheduled Semi-Active Vibration Isolation with a Predictive Relative-Motion Guard for Fruit-Crate Transport on Rough Roads
+Article: Predicting Fruit Contact to Control Semi-Active Vibration Isolation in Mango Crates
 Journal: Journal of Vibration Engineering & Technologies
 Prepared by: C.J.T.R.
 

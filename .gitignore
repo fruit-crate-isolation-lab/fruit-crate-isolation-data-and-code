@@ -1,5 +1,6 @@
 # Python environment and caches
 .venv/
+.venv5/
 __pycache__/
 *.pyc
 
@@ -7,3 +8,4 @@ __pycache__/
 ESM_2/simulation/results/
 ESM_2/simulation/figure_data/
 ESM_2/simulation/journal_figures/
+ESM_5/journal_figures/
